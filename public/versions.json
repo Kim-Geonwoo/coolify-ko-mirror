@@ -1,7 +1,7 @@
 {
   "stable": {
     "coolify": {
-      "version": "4.7.10"
+      "version": "4.7.11"
     },
     "helper": {
       "version": "1.0.19"
@@ -55,7 +55,7 @@
   },
   "nightly": {
     "coolify": {
-      "version": "4.8.0-rc.1.20261215.1"
+      "version": "4.8.0-rc.1.20261215.2"
     },
     "helper": {
       "version": "1.0.19"
@@ -109,8 +109,8 @@
   },
   "coolify-ko": {
     "schema": 1,
-    "upstream": "4.7.10",
-    "upstreamSeenAt": "2026-11-28T20:14:42.378Z",
-    "refreshedAt": "2026-12-15T12:21:10.635Z"
+    "upstream": "4.7.11",
+    "upstreamSeenAt": "2026-12-15T18:26:13.629Z",
+    "refreshedAt": "2026-12-15T18:26:13.629Z"
   }
 }
