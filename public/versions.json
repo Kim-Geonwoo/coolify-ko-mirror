@@ -1,7 +1,7 @@
 {
   "stable": {
     "coolify": {
-      "version": "4.7.12"
+      "version": "4.7.13"
     },
     "helper": {
       "version": "1.0.19"
@@ -109,8 +109,8 @@
   },
   "coolify-ko": {
     "schema": 1,
-    "upstream": "4.7.12",
-    "upstreamSeenAt": "2026-12-17T18:06:53.357Z",
-    "refreshedAt": "2026-12-19T07:26:25.102Z"
+    "upstream": "4.7.13",
+    "upstreamSeenAt": "2026-12-19T13:28:46.998Z",
+    "refreshedAt": "2026-12-19T13:28:46.998Z"
   }
 }
