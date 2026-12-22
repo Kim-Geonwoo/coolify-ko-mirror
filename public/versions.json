@@ -55,7 +55,7 @@
   },
   "nightly": {
     "coolify": {
-      "version": "4.8.0-rc.2.20261222.1"
+      "version": "4.8.0-rc.2.20261222.2"
     },
     "helper": {
       "version": "1.0.19"
@@ -111,6 +111,6 @@
     "schema": 1,
     "upstream": "4.7.13",
     "upstreamSeenAt": "2026-12-19T13:28:46.998Z",
-    "refreshedAt": "2026-12-22T12:49:57.930Z"
+    "refreshedAt": "2026-12-22T18:52:38.047Z"
   }
 }
