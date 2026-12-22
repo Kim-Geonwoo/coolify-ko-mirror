@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "code": "ko",
-  "catalogVersion": "4.7.10",
-  "commit": "45a6078833b1c562fa164c6284a0de030ff81e98",
-  "sha256": "1ebf2f709d55e6b832322ace52688536e574134a95714029225b4aef5e92d94a"
+  "catalogVersion": "4.7.13",
+  "commit": "fa27607235789682e76cd9c547eb81aca0cd6657",
+  "sha256": "937788a84bfe3c64cac95a41df0a086630f4ef369889df19e0a6c4af20ff8a77"
 }
